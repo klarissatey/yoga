@@ -5,52 +5,52 @@
 // ============================================================
 
 window.CONTENT = {
-  intro: "I created this interactive website to showcase what I learned about the 8 limbs this semester.",
+  intro: "I created this interactive website to showcase what I learned about the 8 limbs this semester. Please click around and enjoy!",
 
   yamas: {
-    intro: "[Your words: what this limb means to you.]",
+    intro: "This limb teaches me qualities that make not only a good yogi, but a good person in general.",
     cards: {
-      "Kind": "[Your words about being kind, plus an example from your life.]",
-      "Honest": "[Your words about being honest, plus an example from your life.]",
-      "Open-handed": "[Your words about being open-handed, plus an example from your life.]",
-      "Generous": "[Your words about being generous, plus an example from your life.]",
-      "Being your highest self": "[Your words about being your highest self, plus an example from your life.]"
+      "Kind": "No harm to myself or others, in what I think, say, or do. That includes how I talk to myself.",
+      "Honest": "Telling the truth to others and to myself, even when it's easier not to.",
+      "Open-handed": "Accepting instead of grasping or trying to control. Let it come, let it go.",
+      "Generous": "Giving my time, attention, and the benefit of the doubt, while still taking care of myself.",
+      "Being your highest self": "Being clear on my own yes and no, and giving honest consent."
     }
   },
 
   niyamas: {
-    intro: "[Your words: what this limb means to you.]",
+    intro: "If the Yamas are who a yogi is, the Niyamas are how I actually live it day to day.",
     cards: {
-      "Keep it clean": "[Your words about keeping it clean, plus an example from your life.]",
-      "Contentment": "[Your words about contentment, plus an example from your life.]",
-      "Hard work": "[Your words about hard work, plus an example from your life.]",
-      "Consulting your inner compass": "[Your words about consulting your inner compass, plus an example from your life.]",
-      "Trust the universe": "[Your words about trusting the universe, plus an example from your life.]"
+      "Keep it clean": "Meaning my yes and no, and respecting other people's.",
+      "Contentment": "Being happy with where I am. Balanced with hard work, so I don't just stay on the couch.",
+      "Hard work": "Putting in the effort. Balanced with contentment, so I don't burn out.",
+      "Consulting your inner compass": "Trusting my intuition, because the guru is within.",
+      "Trust the universe": "This comes last. I do the work first, then trust things to unfold in their own time."
     }
   },
 
   poses: {
-    intro: "[Your words: what poses mean to you, and why they come after limbs 1 and 2.]"
+    intro: "Poses come after the Yamas and Niyamas because I bring those values onto the mat. I do each pose with kindness, honesty, and hard work."
   },
 
   breath: {
-    intro: "[Your words: what breath means to you, and how it levels up your practice.]"
+    intro: "Being advanced isn't about doing harder poses. It's doing the poses I already know with a steady breath."
   },
 
   senses: {
-    intro: "[Your words: what this limb means to you, and the difference between hearing and listening.]"
+    intro: "Close your eyes and mouth and turn your ears inward. I can still hear the dog barking, but I choose not to listen to it."
   },
 
   focus: {
-    intro: "[Your words: what this limb means to you, and what makes a good or bad thing to focus on.]"
+    intro: "Focus on one point, like my breath or a positive word. What I focus on matters, because replaying stress is really just meditating on something bad for me."
   },
 
   meditation: {
     // shows after the stillness timer ends
-    afterTimer: "[Your words: what meditation means to you, and why limbs 5 to 7 are the inner limbs.]"
+    afterTimer: "Meditation is the quiet mind, with no thoughts. Limbs 5 to 7 are the inner limbs because nobody else can see them. Only I know if I'm really doing them."
   },
 
   oneness: {
-    intro: "[Your words: what oneness means to you, for yourself and for everyone around you.]"
+    intro: "My body, breath, and mind in sync. It's also connection with everyone, since we're made of the same stardust and breathe the same air, and accepting every part of myself."
   }
 };
