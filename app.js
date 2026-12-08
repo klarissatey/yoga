@@ -304,6 +304,8 @@
       const on = $('#field').classList.toggle('together');
       $('#merge').textContent = on ? 'Spread them out' : 'Bring it all together';
       $('#merge').setAttribute('aria-pressed', String(on));
+      $('#merge').className = on ? 'pill light big' : 'pill solid big';
+      setBody(on ? 'green' : '');
     });
   }
 

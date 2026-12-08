@@ -23,10 +23,11 @@ body {
 }
 body.dark { background: var(--night); color: var(--cream); }
 body.darker { background: var(--night-deep); color: var(--cream); }
+body.green { background: var(--green); color: var(--cream); }
 
 a { color: var(--green); }
 a:hover { color: var(--green-dark); }
-body.dark a, body.darker a { color: var(--cream); }
+body.dark a, body.darker a, body.green a { color: var(--cream); }
 
 button { font: inherit; cursor: pointer; }
 button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #B9A98C; outline-offset: 3px; }
@@ -44,7 +45,7 @@ h1 { font-size: clamp(36px, 6vw, 56px); font-weight: 600; line-height: 1.1; }
 h2 { font-size: 28px; font-weight: 600; }
 .eyebrow { margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--green); }
 .lead { margin: 0; font-size: 18px; line-height: 1.6; color: var(--muted); max-width: 720px; white-space: pre-line; }
-body.dark .lead, body.darker .lead { color: #C9D3C2; }
+body.dark .lead, body.darker .lead, body.green .lead { color: #C9D3C2; }
 .intro { display: flex; flex-direction: column; gap: 14px; max-width: 720px; }
 
 .pill { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; border: none; border-radius: 999px; font-family: var(--heading); font-size: 18px; font-weight: 600; text-decoration: none; }
@@ -137,11 +138,13 @@ body.dark .panel { background: #2A4433; }
 .grow { animation: grow .6s ease; }
 
 /* oneness */
-.field { position: relative; height: 420px; border-radius: 48px; background: var(--cream); overflow: hidden; }
+.field { position: relative; height: 420px; border-radius: 48px; background: var(--cream); overflow: hidden; transition: background 1.2s ease; }
 .field .big, .field .mini { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); border-radius: 999px; display: flex; align-items: center; justify-content: center; text-align: center; transition: left 1.4s ease, top 1.4s ease, opacity 1s ease, transform 1.4s ease; }
 .field .big { width: 300px; height: 300px; max-width: 70vw; max-height: 70vw; background: var(--green); color: var(--cream); font-family: var(--heading); font-size: 40px; font-weight: 700; opacity: 0; transform: translate(-50%, -50%) scale(.4); }
 .field.together .big { opacity: 1; transform: translate(-50%, -50%) scale(1); }
 .field .mini { width: 112px; height: 112px; padding: 12px; color: var(--cream); font-size: 13px; font-weight: 600; line-height: 1.25; }
+body.green .field { background: var(--green-inner); }
+body.green .field .big { background: var(--cream); color: var(--green); }
 .field.together .mini { left: 50% !important; top: 50% !important; opacity: 0; }
 
 @media (max-width: 600px) {
