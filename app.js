@@ -100,7 +100,6 @@
 
   function poses(limb) {
     setBody();
-    // Optional: add an "img" path to any pose (e.g. img: "images/mountain.png") to show an icon.
     const list = [
       { name: 'Mountain', value: 'honesty' },
       { name: 'Cobra', value: 'kindness' },
@@ -120,7 +119,6 @@
         <div class="pose-wrap">
           <div class="pose-card" aria-live="polite">
             <p class="eyebrow">Pose of the day</p>
-            <div class="pose-icon" id="pose-icon"></div>
             <h2 class="pose-name" id="pose-name"></h2>
             <p>Practice it with <strong style="color:var(--green)" id="pose-value"></strong></p>
             <span class="tag">Hold for 5 slow breaths</span>
@@ -136,7 +134,6 @@
       const p = list[i];
       $('#pose-name').textContent = p.name;
       $('#pose-value').textContent = p.value;
-      $('#pose-icon').innerHTML = p.img ? `<img src="${esc(p.img)}" alt="${esc(p.name)} pose">` : '[pose icon]';
       const card = $('.pose-card');
       card.classList.remove('grow'); void card.offsetWidth; card.classList.add('grow');
     };
